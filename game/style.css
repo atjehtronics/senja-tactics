@@ -1,0 +1,30 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #171126;
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #4a2b57 0%, rgba(74, 43, 87, 0) 62%),
+    linear-gradient(180deg, #241737 0%, #171126 55%, #100b1e 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block;
+  cursor: pointer;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
